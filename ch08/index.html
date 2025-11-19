@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .p-box{
+            display: flex;
+            padding: 10px;
+            box-sizing: border-box;
+            border: 1px solid #555;
+            width: 550px;
+            height: 350px;
+            flex-direction: column;
+            letter-spacing: 0;
+            justify-content: space-around;
+        }
+
+        .m-box{
+            width: 100%;
+            height: 33%;
+            display: flex;
+            flex-direction: row;
+            align-items:center;
+            justify-content: space-around;
+
+        }
+        .c-box{
+            box-sizing: border-box;
+            border: 1px solid rebeccapurple;
+            width: 100px;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+        .c-box img{
+            width: 100%;
+            height: auto;
+        }
+        
+        .c-box:hover{
+            background-color: #444;
+        }
+
+        #eventbox{
+            justify-content: center;
+            width: 205px;
+            overflow: hidden;
+        }
+
+        #eventbox img{
+            box-sizing: border-box;
+            width: 100%;
+            height: auto;
+        }
+
+        .banner{
+            display: flex;
+            box-sizing: border-box; 
+            border: 1px solid rebeccapurple;
+            width: 99%;
+            height: 100%;
+            justify-content: center;
+            align-items: center;
+            line-height: 50px;
+        }
+
+        
+        .banner h1{
+            font-weight: 400;
+            color: #444;
+        }
+    </style>
+</head>
+<body>
+    <div class="p-box">
+        <div class="m-box">
+            <div class="c-box"><img src="https://img.danawa.com/prod_img/500000/616/833/img/3833616_1.jpg?_v=20170329122809&shrink=360:360" alt=""></div>
+            <div class="c-box"></div>
+            <div class="c-box"></div>
+            <div class="c-box"></div>
+            <div class="c-box"></div>
+        </div>
+        <div class="m-box">
+            <div class="c-box"></div>
+            <div class="c-box"></div>
+            <div class="c-box"></div>
+            <div class="c-box" id="eventbox"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCMyfxYyYbomKDX9v7m68VECzke_A8Vs02pw&s" alt=""></div>
+        </div>
+        <div class="m-box">
+            <div class="banner"><h1>광고 환영</h1></div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html{
+            background-color: #161617;
+        }
+
+        .root{
+            margin: 0 auto;
+            display: flex;
+            width: 1260px;
+            height: 800px;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .container{
+            padding: 152px 0 62px;
+            width: 1260px;
+            
+        }
+
+        .header{
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            padding-bottom: 40px;
+        }
+        
+        .header h1{
+            margin: 0;
+            font-size: 46px;
+            color: #86868b;
+        }
+        
+        .header a{
+            color: #2997ff;
+        }
+
+        .card-flex-box{
+            width: 100%;
+            display: flex;
+            list-style-type: none;
+            gap: 25px;
+            background-color: aliceblue;
+            flex-direction: row;
+            margin: 25px 0;
+            padding: 0;
+        }
+
+        .card-flex-box li{
+            flex-shrink: 0;
+            border-radius: 28px;
+            width: 372px;
+            height: 348px;
+            background-color: darkblue;
+            transition: all 0.3s ease-in-out;
+        }
+        .card-flex-box li:hover{
+            transform: scale(105%);
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="root">
+        <div class="container">
+            <div class="header">
+                <div>
+                    <h1>iPad, Apple에서 사면</h1>
+                    <h1>가장 좋은 이유</h1>
+                </div>
+                <div>
+                    <a href="https://www.apple.com/kr/ipad-pro/">iPad 쇼핑하기 ></a>
+                </div>
+            </div>
+        </div>
+        <ul class="card-flex-box">
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </div>
+</body>
+</html>
