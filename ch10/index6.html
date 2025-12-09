@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <style>
+        body > div {
+            display: flex;
+            flex-direction: row;
+            margin: 300px 100px
+        }
+        body > div > div{
+            display: flex;
+            box-sizing: border-box;
+            width: 200px;
+            height: 100px;
+            border: 2px solid cadetblue;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        body > div > div >a{
+            text-decoration: none;
+            font-size: 40px;
+            font-weight: 600;
+            color: cadetblue;
+            transition: all 0.3s ease-in-out;
+        }
+        
+        body > div > div:hover{
+            background-color: cadetblue;
+            z-index: 1;
+        }
+
+        body > div > div:hover a{
+            color: #fff;
+            transform: scale(105%);
+        }
+
+        body > div > div:hover div{
+            display: block;
+        }
+        
+        body > div div:first-child{
+            border-radius: 10px 0 0 10px;
+        }
+
+        body > div div:last-child{
+            border-radius: 0 10px 10px 0;
+        }
+
+        body > div div:not(body > div > div:last-child){
+            margin-right: -2px;
+        }
+        
+        .day{
+            display: none;
+            color: #fff;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        
+
+    </style>
+</head>
+<body>
+    <div>
+        <div><a href="">MON</a><div class="day">월요일</div></div>
+        <div><a href="">TUE</a><div class="day">화요일</div></div>
+        <div><a href="">WED</a><div class="day">수요일</div></div>
+        <div><a href="">THU</a><div class="day">목요일</div></div>
+        <div><a href="">FRI</a><div class="day">금요일</div></div>
+        <div><a href="">SAT</a><div class="day">토요일</div></div>
+        <div><a href="">SUN</a><div class="day">일요일</div></div>
+    </div>
+</body>
+</html>

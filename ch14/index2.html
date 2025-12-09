@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //호이스팅 초기화와 출력 이후에 선언을 하는 것
+        //var는 쓰면 안됨. let을 사용해야함
+
+        a = 10;
+        b = 20;
+        char = 'a';
+
+
+        console.log(a);
+        console.log(b);
+        
+        b = 30;
+
+        console.log(b);
+
+        console.log(typeof b);
+        console.log(typeof char);
+
+        const c = 10;
+
+        print();
+
+
+        function print(){
+            console.log("출력!!")
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 익명함수
+        const fx1 = function a(){};
+        fx1();
+        const fx2 = function(){};
+        fx2();
+
+        function fx3(c){
+            c();
+        }
+        fx3(function b(){});
+        fx3(function (){});
+
+        // 화살표 함수
+        fx3(()=>{});
+
+        const fx4 = () => {};
+        
+        // function과 ()=>{}는 기능적으로는 유사하지만 
+        // ()=>{}는 객체에서 this(자신을 지칭하는)를 사용할 수 없다.
+        function main (){
+            const add = (a,b) => {
+                return a + b;
+            }
+
+            const minus = (a,b) => {
+                return a - b;
+            }
+
+            console.log(add(10,20));
+            console.log(minus(10,20));
+        }
+
+        main();
+
+        setTimeout(()=>{
+            console.log("3초 뒤에 출력");
+        },3000);
+
+        console.log("3초 뒤에 출력????");
+    
+    </script>
+</body>
+</html>

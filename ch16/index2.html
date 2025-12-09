@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const nums = [10, 20, 30, 40];
+        let newNums = [];
+
+        for(let i = 0; i<nums.length; i++){
+            newNums.push(nums[i]*10);
+        }
+
+        console.log(newNums);
+        
+        let newNums2 = [];
+        newNums2 = nums.map(n => n*10);
+
+        console.log(newNums2);
+        
+        let newNums3 = [];
+        newNums3 = nums.filter(num => num >20);
+        console.log(newNums3);
+
+
+       let newNums5 = nums.filter((n,index)=>index !== 1);
+       console.log(newNums5);
+
+       function filter(arr, fx){
+            const array = [];
+            for(let i = 0; i<arr.length; i++){
+                const n = arr[i];
+                if(fx(n,i)){
+                    array.push(arr[i]);
+                }
+            }
+       }
+       console.log(filter(nums, n => n !== 1))
+
+    </script>
+    <div style="border: 1px solid darkblue; width: 100px; height: 100px;"></div>
+</body>
+</html>

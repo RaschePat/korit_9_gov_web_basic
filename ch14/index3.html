@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //함수
+        function fx1(){
+            console.log("함수1 호출");
+        }
+
+        // fx1();
+        
+        function fx1(){
+            console.log("함수1 호출!!!");
+        }
+
+
+        const fx2 = fx1;
+        const fx3 = fx2;
+        function fx4(){
+            return function fx5(){
+                console.log("함수5 호출!!");
+            }
+        }
+
+        function fx10(){
+            return function fx5(){
+                console.log("함수5 호출!!");
+            }
+        }
+
+        let a;
+
+        let fx6 = fx4()();
+        let fx7 = fx4()();
+        let fx8 = fx4();
+        let fx9 = fx4();
+        let fx11 = fx4;
+        let fx12 = fx4;
+
+
+        console.log(fx6);
+        console.log(fx6===fx7);
+        console.log(fx6===a);
+        console.log(fx8===fx9);
+        console.log(fx4==fx10);
+        console.log(fx11==fx12);
+        console.log(typeof fx8);
+
+    </script>
+</body>
+</html>

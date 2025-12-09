@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //콜백 함수
+
+        function fx(callback, a, b){
+            if (a === undefined || b === undefined){
+                callback();
+                console.log(callback());
+                return;
+            }
+            const result = callback(a,b);
+            console.log("결과: "+result);
+            console.log(typeof result);
+        }
+
+        //fx함수를 호출할 때 매개변수로 print 함수 "정의"를 주입
+        //print함수는 기존에 있던게 아니고 이 줄안에 새로 생성됨
+        fx(function print() {console.log("출력")});
+        
+        fx(function add(a,b) {return a+b;});
+
+        // if문에서 걸려서 a에 10이 들어가는게 아니라 callback() <- 아무 값도 들어가지 않음
+        fx(function add(a,b) {return a+b;},10);
+        fx(function add(a,b) {return a+b;},10, 20);
+    </script>
+</body>
+</html>
